@@ -260,10 +260,12 @@ def yamllint(context):
 def cli(context):
     """Enter the image to perform troubleshooting or dev work.
 
+    The local flag is set in the container, so `invoke` commands run there directly and do not start Docker again.
+
     Args:
         context (obj): Used to run specific commands
     """
-    dev = f"docker run -it -v {context.jdiff.pwd}:/local {context.jdiff.image_name}:{context.jdiff.image_ver} /bin/bash"
+    dev = f"docker run -it -e INVOKE_JDIFF_LOCAL=True -v {context.jdiff.pwd}:/local {context.jdiff.image_name}:{context.jdiff.image_ver} /bin/bash"
     context.run(f"{dev}", pty=True)
 
 
@@ -330,6 +332,7 @@ def docs(context):
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     }
 )
 def generate_release_notes(context, version="", date=""):
@@ -362,6 +365,11 @@ def generate_release_notes(context, version="", date=""):
     }
 )
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+        "keep": "Keep existing release notes files. Useful for testing. (default: False).",
+    }
+)
+>>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 def generate_release_notes(context, version="", date="", keep=False):
     """Generate Release Notes using Towncrier."""
     command = "poetry run towncrier build"
@@ -378,6 +386,7 @@ def generate_release_notes(context, version="", date="", keep=False):
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> f3dca29 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 =======
 >>>>>>> ac9044b (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
@@ -385,5 +394,7 @@ def generate_release_notes(context, version="", date="", keep=False):
 >>>>>>> 64d8762 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 =======
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
     # Due to issues with git repo ownership in the containers, this must always run locally.
     context.run(command)

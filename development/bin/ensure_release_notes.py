@@ -12,12 +12,16 @@ Example:
 """
 
 import argparse
+<<<<<<< HEAD
 
 try:
     import tomllib
 except ImportError:
     import tomli as tomllib
 
+=======
+import tomllib
+>>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 from pathlib import Path
 
 

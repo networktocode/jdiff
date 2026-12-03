@@ -4,6 +4,7 @@ name = "jdiff"
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 version = "1.0.3a0"
 =======
 version = "0.1.0a0"
@@ -17,25 +18,28 @@ version = "0.1.0a0"
 =======
 version = "0.1.0a0"
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+version = "0.1.0a0"
+>>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 description = "Python library for examining structured data."
 authors = ["Network to Code, LLC <opensource@networktocode.com>"]
 readme = "README.md"
-homepage = "https://jdiff.readthedocs.io/"
+homepage = "https://jdiff.readthedocs.io/en/latest/"
 repository = "https://github.com/networktocode/jdiff"
-documentation = "https://jdiff.readthedocs.io/"
+documentation = "https://jdiff.readthedocs.io/en/latest/"
 license = "Apache-2.0"
 keywords = ["json", "diff", "network"]
 classifiers = [
     "Intended Audience :: Developers",
     "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
 ]
 
+<<<<<<< HEAD
 include = [
     # Poetry by default will exclude files that are in .gitignore
     { path = "jdiff/static/jdiff/docs/**/*", format = ["sdist", "wheel"] }
@@ -48,11 +52,14 @@ packages = [
 <<<<<<< HEAD
 ]
 
+=======
+>>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 packages = [
     { include = "jdiff" },
 ]
 
 [tool.poetry.dependencies]
+<<<<<<< HEAD
 <<<<<<< HEAD
 python = ">=3.10,<3.14"
 deepdiff = ">=8.6.1,<9.0.0"
@@ -81,11 +88,14 @@ coverage = "~7.15.4"
 
 [tool.poetry.dependencies]
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 python = ">=3.10,<3.15"
 click = "*"
 
 [tool.poetry.group.dev.dependencies]
 coverage = "~7.15.4"
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -96,6 +106,8 @@ coverage = "~7.15.4"
 >>>>>>> 64d8762 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 =======
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 pytest = "*"
 mock = "*"
 pyyaml = "^6.0.1"
@@ -135,6 +147,7 @@ mkdocstrings-python = "~2.0.5"
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> ac9044b (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
@@ -142,6 +155,8 @@ mkdocstrings-python = "~2.0.5"
 >>>>>>> 64d8762 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 =======
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 
 [tool.poetry.scripts]
 jdiff = 'jdiff.cli:main'
@@ -151,7 +166,7 @@ jdiff = 'jdiff.cli:main'
 
 [tool.ruff]
 line-length = 120
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = [
