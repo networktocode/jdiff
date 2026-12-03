@@ -16,15 +16,21 @@ for file_path in Path(PACKAGE).rglob("*.py"):
     modules.add(".".join(parts))
 
 <<<<<<< HEAD
+<<<<<<< HEAD
     with mkdocs_gen_files.open(full_doc_path, "w") as fd:
         identifier = ".".join(parts)
         print(f"::: {identifier}", file=fd)
 =======
+=======
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 with mkdocs_gen_files.open("dev/code_reference.md", "w") as fd:
     print("# Code Reference\n", file=fd)
     for module in sorted(modules):
         print(f"::: {module}\n", file=fd)
+<<<<<<< HEAD
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 
 # The page is generated, so "edit this page" should lead to this script.
 mkdocs_gen_files.set_edit_path("dev/code_reference.md", "generate_code_reference_pages.py")

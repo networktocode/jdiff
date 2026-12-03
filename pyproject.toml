@@ -5,6 +5,7 @@ name = "jdiff"
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 version = "1.0.3a0"
 =======
 version = "0.1.0a0"
@@ -21,6 +22,9 @@ version = "0.1.0a0"
 =======
 version = "0.1.0a0"
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+version = "0.1.0a0"
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 description = "Python library for examining structured data."
 authors = ["Network to Code, LLC <opensource@networktocode.com>"]
 readme = "README.md"
@@ -40,6 +44,7 @@ classifiers = [
 ]
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 include = [
     # Poetry by default will exclude files that are in .gitignore
     { path = "jdiff/static/jdiff/docs/**/*", format = ["sdist", "wheel"] }
@@ -54,11 +59,14 @@ packages = [
 
 =======
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 packages = [
     { include = "jdiff" },
 ]
 
 [tool.poetry.dependencies]
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 python = ">=3.10,<3.14"
@@ -90,11 +98,14 @@ coverage = "~7.15.4"
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 =======
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 python = ">=3.10,<3.15"
 click = "*"
 
 [tool.poetry.group.dev.dependencies]
 coverage = "~7.15.4"
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -108,6 +119,8 @@ coverage = "~7.15.4"
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 =======
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 pytest = "*"
 mock = "*"
 pyyaml = "^6.0.1"
@@ -148,6 +161,7 @@ mkdocstrings-python = "~2.0.5"
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 =======
 >>>>>>> ac9044b (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
@@ -157,6 +171,8 @@ mkdocstrings-python = "~2.0.5"
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 =======
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 
 [tool.poetry.scripts]
 jdiff = 'jdiff.cli:main'

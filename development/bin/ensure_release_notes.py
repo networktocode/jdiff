@@ -13,6 +13,7 @@ Example:
 
 import argparse
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 try:
     import tomllib
@@ -22,6 +23,9 @@ except ImportError:
 =======
 import tomllib
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+import tomllib
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 from pathlib import Path
 
 

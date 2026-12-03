@@ -93,12 +93,16 @@ jobs:
       matrix:
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         python-version: ["3.10"]
 =======
         python-version: ["3.10", "3.14"]
 =======
         python-version: ["3.11", "3.14"]
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+        python-version: ["3.11", "3.14"]
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
     env:
       INVOKE_JDIFF_PYTHON_VER: "${{ matrix.python-version }}"
     steps:
@@ -135,10 +139,14 @@ jobs:
       fail-fast: true
       matrix:
 <<<<<<< HEAD
+<<<<<<< HEAD
         python-version: ["3.10", "3.14"]
 =======
         python-version: ["3.11", "3.14"]
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+        python-version: ["3.11", "3.14"]
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
     runs-on: "ubuntu-latest"
 >>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
     env:
@@ -148,6 +156,7 @@ jobs:
       - name: "Check out repository code"
         uses: "actions/checkout@v7"
       - name: "Setup environment"
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -282,6 +291,11 @@ jobs:
         with:
           poetry-version: "2.1.3"
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+        uses: "networktocode/gh-action-setup-poetry-environment@v7"
+        with:
+          poetry-version: "2.1.3"
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
       - name: "Run Tests"
         run: "poetry run invoke pytest"
   changelog:

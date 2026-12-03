@@ -14,10 +14,14 @@ Choose your own adventure:
 
 - Patch release from `develop`? Jump [here](#all-release-branches-branch-off-of-develop).
 <<<<<<< HEAD
+<<<<<<< HEAD
 - Minor release? Continue with [Minor Version Bumps](#minor-version-bumps) and then [All Releases from `develop`](#all-release-branches-branch-off-of-develop).
 =======
 - Minor release? Continue with [Minor Version Bumps](#minor-version-bumps) and then [All `release` branches branch off of `develop`](#all-release-branches-branch-off-of-develop).
 >>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
+=======
+- Minor release? Continue with [Minor Version Bumps](#minor-version-bumps) and then [All `release` branches branch off of `develop`](#all-release-branches-branch-off-of-develop).
+>>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 
 ## Minor Version Bumps
 
