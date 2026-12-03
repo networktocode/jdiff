@@ -328,54 +328,9 @@ def docs(context):
     help={
         "version": "Version of jdiff to generate the release notes for.",
         "date": "Date of the release (default: today).",
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-    }
-)
-def generate_release_notes(context, version="", date=""):
-    """Generate Release Notes using Towncrier."""
-    if not version:
-        version = context.run("poetry version --short", hide=True).stdout.strip()
-
-    version_major_minor = ".".join(version.split(".")[:2])
-    context.run(f"poetry run python bin/ensure_release_notes.py --version {version_major_minor}")
-
-    command = f"poetry run towncrier build --version {version} --yes"
-    if date:
-        command += f" --date {date}"
-=======
         "keep": "Keep existing release notes files. Useful for testing. (default: False).",
     }
 )
-=======
-        "keep": "Keep existing release notes files. Useful for testing. (default: False).",
-    }
-)
->>>>>>> ac9044b (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
-        "keep": "Keep existing release notes files. Useful for testing. (default: False).",
-    }
-)
->>>>>>> 64d8762 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
-        "keep": "Keep existing release notes files. Useful for testing. (default: False).",
-    }
-)
->>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
-        "keep": "Keep existing release notes files. Useful for testing. (default: False).",
-    }
-)
->>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
-        "keep": "Keep existing release notes files. Useful for testing. (default: False).",
-    }
-)
->>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
 def generate_release_notes(context, version="", date="", keep=False):
     """Generate Release Notes using Towncrier."""
     command = "poetry run towncrier build"
@@ -389,21 +344,5 @@ def generate_release_notes(context, version="", date="", keep=False):
     version_major_minor = ".".join(version.split(".")[:2])
     context.run(f"poetry run python development/bin/ensure_release_notes.py --version {version_major_minor}")
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
->>>>>>> f3dca29 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
->>>>>>> ac9044b (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
->>>>>>> 64d8762 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
->>>>>>> 7afecc1 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
->>>>>>> b83e2f2 (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
-=======
->>>>>>> 409b0bf (Cookie updated targeting develop by NetworkToCode Cookie Drift Manager Tool)
     # Due to issues with git repo ownership in the containers, this must always run locally.
     context.run(command)
