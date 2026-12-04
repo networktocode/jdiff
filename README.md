@@ -16,11 +16,11 @@
 
 ## Documentation
 
-Full documentation for this library can be found over on the [Jdiff Docs](https://jdiff.readthedocs.io/) website:
+Full documentation for this library can be found over on the [Jdiff Docs](https://jdiff.readthedocs.io/en/latest/) website:
 
-- [User Guide](https://jdiff.readthedocs.io/en/latest/user/lib_overview/) - Overview, Using the library, Getting Started.
-- [Administrator Guide](https://jdiff.readthedocs.io/en/latest/admin/install/) - How to Install, Configure, Upgrade, or Uninstall the library.
-- [Developer Guide](https://jdiff.readthedocs.io/en/latest/dev/contributing/) - Extending the library, Code Reference, Contribution Guide.
+- [User Guide](https://jdiff.readthedocs.io/en/latest/user/lib_overview/) - Overview, Using the Library, Getting Started.
+- [Administrator Guide](https://jdiff.readthedocs.io/en/latest/admin/install/) - How to Install, Configure, Upgrade, or Uninstall the Library.
+- [Developer Guide](https://jdiff.readthedocs.io/en/latest/dev/contributing/) - Extending the Library, Code Reference, Contribution Guide.
 - [Release Notes / Changelog](https://jdiff.readthedocs.io/en/latest/admin/release_notes/).
 - [Frequently Asked Questions](https://jdiff.readthedocs.io/en/latest/user/faq/).
 

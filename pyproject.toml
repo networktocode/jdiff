@@ -4,27 +4,32 @@ version = "1.0.3a0"
 description = "Python library for examining structured data."
 authors = ["Network to Code, LLC <opensource@networktocode.com>"]
 readme = "README.md"
-homepage = "https://jdiff.readthedocs.io/"
+homepage = "https://jdiff.readthedocs.io/en/latest/"
 repository = "https://github.com/networktocode/jdiff"
-documentation = "https://jdiff.readthedocs.io/"
+documentation = "https://jdiff.readthedocs.io/en/latest/"
 license = "Apache-2.0"
 keywords = ["json", "diff", "network"]
 classifiers = [
     "Intended Audience :: Developers",
     "Development Status :: 5 - Production/Stable",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
 ]
+
+packages = [
+    { include = "jdiff" },
+]
+
 include = [
     "LICENSE",
     "README.md",
 ]
 
 [tool.poetry.dependencies]
-python = ">=3.10,<3.14"
+python = ">=3.11,<3.15"
 deepdiff = ">=8.6.1,<9.0.0"
 jmespath = "^1.0.1"
 
@@ -145,7 +150,7 @@ addopts = "-vv --doctest-modules -p no:warnings --ignore-glob='*mock*'"
 package = "jdiff"
 directory = "changes"
 filename = "docs/admin/release_notes/version_X.Y.md"
-template = "towncrier_template.j2"
+template = "development/towncrier_template.j2"
 start_string = "<!-- towncrier release notes start -->"
 issue_format = "[#{issue}](https://github.com/networktocode/jdiff/issues/{issue})"
 
