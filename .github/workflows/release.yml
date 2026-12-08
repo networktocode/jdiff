@@ -15,6 +15,6 @@ jobs:
       build_docs: false  # Docs are built by Read the Docs
       # python_version: "3.13"
     secrets:
-      SLACK_WEBHOOK_URL: "${{ secrets.OSS_PYPI_SLACK_WEBHOOK_URL }}"
+      SLACK_WEBHOOK_URL: "${{ secrets.SLACK_WEBHOOK_URL }}"
       # Without GH_BOT_TOKEN the post-release PR is opened with GITHUB_TOKEN and does not trigger CI.
       # GH_BOT_TOKEN: "${{ secrets.GH_NTC_BOT_TOKEN }}"
