@@ -28,7 +28,7 @@ on:  # yamllint disable-line rule:truthy rule:comments
 
 jobs:
   prepare-release:
-    uses: "networktocode/github-reusable-workflows/.github/workflows/ntc-prepare-release.yml@main"
+    uses: "networktocode/github-reusable-workflows/.github/workflows/ntc-prepare-release.yml@v1"
     permissions:
       contents: "write"
       pull-requests: "write"

@@ -6,7 +6,7 @@ on:  # yamllint disable-line rule:truthy rule:comments
 
 jobs:
   release:
-    uses: "networktocode/github-reusable-workflows/.github/workflows/ntc-release.yml@main"
+    uses: "networktocode/github-reusable-workflows/.github/workflows/ntc-release.yml@v1"
     permissions:
       contents: "write"
       pull-requests: "write"

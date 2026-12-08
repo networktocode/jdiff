@@ -12,7 +12,7 @@ on:  # yamllint disable-line rule:truthy rule:comments
 
 jobs:
   ci:
-    uses: "networktocode/github-reusable-workflows/.github/workflows/ntc-ci.yml@main"
+    uses: "networktocode/github-reusable-workflows/.github/workflows/ntc-ci.yml@v1"
     with:
       project_type: "python-library"
       project_name: "jdiff"
