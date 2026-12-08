@@ -269,7 +269,7 @@ We will define a JMESPath expression for the values we want to test and extract 
 
 Define a tolerance percentage.
 ```python
-my_tolerance=10
+my_tolerance = 10
 ```
 Pass the extracted values and tolerance as arguments to the `evaluate` method.
 ```python
@@ -800,20 +800,20 @@ jdiff_exact_match = CheckType.create("exact_match")
 jdiff_evaluate_response, _ = jdiff_exact_match.evaluate(extracted_reference_data, extracted_comparison_data)
 
 parsed_extra, parsed_missing = parse_diff(
-     jdiff_evaluate_response,
-     comparison_data,
-     reference_data,
-     match_key,
+    jdiff_evaluate_response,
+    comparison_data,
+    reference_data,
+    match_key,
 )
 ```
 Which results in:
 
 ```python
-In [24]: parsed_extra
-{'hostname': 'veos-0', 'domain-name': 'ntc.com'}
+In[24]: parsed_extra
+{"hostname": "veos-0", "domain-name": "ntc.com"}
 
-In [25]: parsed_missing
-Out[25]: {'hostname': 'veos', 'ip name': 'ntc.com'}
+In[25]: parsed_missing
+Out[25]: {"hostname": "veos", "ip name": "ntc.com"}
 ```
 
 Now you can see how valuable this data can be to reconstruct, or remediate a out of compliant JSON object.
