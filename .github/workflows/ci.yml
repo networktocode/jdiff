@@ -17,9 +17,9 @@ jobs:
       project_type: "python-library"
       project_name: "jdiff"
       # Optional overrides (defaults shown):
-      min_python_version: "3.11`"
+      min_python_version: "3.11"
       max_python_version: "3.14"
-      python_versions: '["3.11", "3.14"]'
+      python_versions: "['3.11', '3.14']"
       poetry_version: "2.5.2"
       regenerate_lockfile: "true"
       check_docs: true
